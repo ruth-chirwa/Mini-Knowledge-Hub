@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "Intro to AI",
+    "category": "AI",
+    "difficulty": "Beginner",
+    "shortDesc": "Learn the basics of Artificial Intelligence.",
+    "fullDesc": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines. This resource introduces key AI concepts, terminology, history, and real-world use cases."
+  },
+  {
+    "id": 2,
+    "title": "Machine Learning Foundations",
+    "category": "AI",
+    "difficulty": "Intermediate",
+    "shortDesc": "Core concepts behind machine learning models.",
+    "fullDesc": "This resource explains supervised and unsupervised learning, common algorithms, training data, model evaluation, and practical examples of machine learning systems."
+  },
+  {
+    "id": 3,
+    "title": "Deep Learning with Neural Networks",
+    "category": "AI",
+    "difficulty": "Advanced",
+    "shortDesc": "Explore deep learning and neural networks.",
+    "fullDesc": "Covers neural networks, backpropagation, convolutional and recurrent networks, and how deep learning powers image recognition, NLP, and modern AI systems."
+  },
+  {
+    "id": 4,
+    "title": "Web Security Basics",
+    "category": "Cybersecurity",
+    "difficulty": "Intermediate",
+    "shortDesc": "Understand common web vulnerabilities.",
+    "fullDesc": "Learn about common web security threats such as XSS, SQL Injection, CSRF, authentication flaws, and best practices for securing web applications."
+  },
+  {
+    "id": 5,
+    "title": "Cybersecurity Fundamentals",
+    "category": "Cybersecurity",
+    "difficulty": "Beginner",
+    "shortDesc": "Introduction to cybersecurity principles.",
+    "fullDesc": "This resource covers basic cybersecurity concepts including threats, vulnerabilities, malware, encryption, firewalls, and security best practices."
+  },
+  {
+    "id": 6,
+    "title": "Ethical Hacking Concepts",
+    "category": "Cybersecurity",
+    "difficulty": "Advanced",
+    "shortDesc": "Learn how ethical hackers find system weaknesses.",
+    "fullDesc": "Explores penetration testing methodologies, vulnerability scanning, exploitation techniques, and ethical responsibilities of security professionals."
+  },
+  {
+    "id": 7,
+    "title": "HTML & CSS Fundamentals",
+    "category": "Web",
+    "difficulty": "Beginner",
+    "shortDesc": "Build the foundation of the web.",
+    "fullDesc": "Learn how HTML structures web pages and how CSS styles them, including layouts, responsive design, and best practices for clean UI development."
+  },
+  {
+    "id": 8,
+    "title": "JavaScript for the Web",
+    "category": "Web",
+    "difficulty": "Intermediate",
+    "shortDesc": "Make web pages interactive using JavaScript.",
+    "fullDesc": "Covers JavaScript fundamentals, DOM manipulation, events, asynchronous programming, and how JavaScript powers modern web applications."
+  },
+  {
+    "id": 9,
+    "title": "Advanced React Patterns",
+    "category": "Web",
+    "difficulty": "Advanced",
+    "shortDesc": "Improve scalability and performance in React apps.",
+    "fullDesc": "Explores advanced React concepts such as hooks patterns, context, performance optimization, reusable components, and large-scale app architecture."
+  },
+  {
+    "id": 10,
+    "title": "Networking Basics",
+    "category": "Networking",
+    "difficulty": "Beginner",
+    "shortDesc": "Understand how computers communicate.",
+    "fullDesc": "This resource explains IP addressing, DNS, HTTP/HTTPS, network devices, and basic troubleshooting techniques."
+  },
+  {
+    "id": 11,
+    "title": "Computer Networks Deep Dive",
+    "category": "Networking",
+    "difficulty": "Intermediate",
+    "shortDesc": "Explore how modern networks operate.",
+    "fullDesc": "Covers OSI and TCP/IP models, routing, switching, protocols, latency, bandwidth, and how data flows across networks."
+  },
+  {
+    "id": 12,
+    "title": "Network Security & Firewalls",
+    "category": "Networking",
+    "difficulty": "Advanced",
+    "shortDesc": "Protect networks from threats.",
+    "fullDesc": "Learn how firewalls, IDS/IPS systems, VPNs, and network segmentation help secure enterprise and cloud networks."
+  }
+]
